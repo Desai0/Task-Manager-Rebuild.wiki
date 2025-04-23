@@ -1,1 +1,1 @@
-Welcome to the Task-Manager-Rebuild wiki!
+Добро пожаловать в Task-Manager-Rebuild wiki!
